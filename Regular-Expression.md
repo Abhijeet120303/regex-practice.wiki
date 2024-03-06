@@ -19,3 +19,8 @@ public class UserDTO {
     // other fields, getters, and setters
 }
 ***
+# 10 Examples on Regular Expressions
+<b>1. For Username </b><br>
+- Username should have 5 to 15 characters<br>
+- Username should have only small letters and digits<br>
+<b>Regular Expression = [a-z0-9]{5,15}</b>
