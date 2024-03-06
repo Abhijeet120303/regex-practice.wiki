@@ -1,8 +1,8 @@
 # Regular Expression
 
 1)In a Spring Boot application, the Data Transfer Object (DTO) pattern is often used to encapsulate data being transferred between different layers of the application, such as between the controller and the service layer.<br>
-2) Regular expressions (regex) can be employed within DTOs to enforce specific patterns for the data being transferred.
-3) This is particularly useful for validating and ensuring the integrity of the input data. Here's a guide on how you can use regex in DTOs within a Spring Boot application:
+2) Regular expressions (regex) can be employed within DTOs to enforce specific patterns for the data being transferred.<br>
+3) This is particularly useful for validating and ensuring the integrity of the input data. Here's a guide on how you can use regex in DTOs within a Spring Boot application.<br>
 ***
 # Annotation-Based Validation with @Pattern in DTOs:
 Spring provides the @Pattern annotation as part of the javax.validation.constraints package. This annotation can be used to enforce that a field in a DTO adheres to a specific regex pattern.
