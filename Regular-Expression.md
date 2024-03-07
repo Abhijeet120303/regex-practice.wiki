@@ -24,3 +24,9 @@ public class UserDTO {
 - Username should have 5 to 15 characters<br>
 - Username should have only small letters and digits<br>
 <b>Regular Expression = [a-z0-9]{5,15}</b>
+***
+<b>1. For Email </b><br>
+- Email Must be 8 to 25 characters
+- Email Should have only lowercase characters
+- Email Should Include "@" & "." Special characters.
+<b>Regular Expression = [a-z]{3,50}(@)[a-z]{3,50}(.)[a-z]{2,3}</b>
