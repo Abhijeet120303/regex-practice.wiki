@@ -35,7 +35,7 @@ public class UserDTO {
 - Password Should be minimum of 8 character
 - Password Should have atleast 1 capital letter
 - Password Should have 1 small letter
-- Password Should have atleast 1 special characterfrom => @,_,- <br>
+- Password Should have atleast 1 special characterfrom => @, _ ,- <br>
 <b>Regular Expression = [a-zA-Z]{8,15}[@,-,_]</b>
 ***
 <b>4. For age </b><br>
