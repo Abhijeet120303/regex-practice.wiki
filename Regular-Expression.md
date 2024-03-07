@@ -28,5 +28,13 @@ public class UserDTO {
 <b>1. For Email </b><br>
 - Email Must be 8 to 25 characters
 - Email Should have only lowercase characters
-- Email Should Include "@" & "." Special characters.
+- Email Should Include "@" & "." Special characters.<br>
 <b>Regular Expression = [a-z]{3,50}(@)[a-z]{3,50}(.)[a-z]{2,3}</b>
+***
+<b>1. For Password </b><br>
+- Password Should be minimum of 8 character
+- Password Should have atleast 1 capital letter
+- Password Should have 1 small letter
+- Password Should have atleast 1 special characterfrom => @,_,-</b>
+<b>Regular Expression = [a-zA-Z]{8,15}[@,-,_]</b>
+
