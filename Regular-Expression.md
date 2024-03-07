@@ -36,7 +36,7 @@ public class UserDTO {
 - Password Should have atleast 1 capital letter
 - Password Should have 1 small letter
 - Password Should have atleast 1 special characterfrom => @, _ ,- <br>
-<b>Regular Expression = [a-zA-Z]{8,15}[@,-,_]</b>
+<b>Regular Expression =^(?=.*[a-z])(?=.*[A-Z])(?=.*[@_,\\-]).*$</b>
 ***
 <b>4. For age </b><br>
 - Age Should be Positive Integer
@@ -46,7 +46,7 @@ public class UserDTO {
 <b>5. For Mobile Number </b><br>
 - Mobile Number Should be Positive Integer
 - Mobile Number size is 10 digits<br>
-<b>Regular Expression = [0-9]{10}</b>
+<b>Regular Expression =^\\+?[0-9]{10,}$</b>
 ***
 <b>6. For Credit Card Number </b><br>
 - Credit Card Number Should be Positive Integer
